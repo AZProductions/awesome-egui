@@ -58,3 +58,4 @@ These libraries are in no particular order.
 - [Rivet, a set of open-source Linux desktop apps written in Rust with egui](https://github.com/rivetsoft/apps)
 - [Swoop](https://github.com/i-mufeng/muffin-swoop) - Download manager for Windows and macOS with per-segment progress and live speed charts drawn in egui
 - [Redline](https://github.com/ThomasConway01/redline) - Native desktop dashboard that shows live Claude, Codex and Antigravity usage limits as gauges with reset countdowns, threshold notifications and local usage history, written in Rust with egui
+- [ZeroLog Music](https://github.com/ZerologCH/native-music-player) - Cross-platform desktop and Android music player built with egui/eframe and wgpu for local audio playback (FLAC, MP3, AAC, OGG, WAV), 10-band EQ, and live radio
