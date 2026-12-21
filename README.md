@@ -54,4 +54,9 @@ These libraries are in no particular order.
 - [headlines](https://github.com/creativcoder/headlines)
 - [rgis](https://github.com/frewsxcv/rgis)
 - [TMOP, a task manager and system monitor for Windows, Linux and macOS](https://github.com/tekikaito/tmop)
+- [DIYPets](https://github.com/smresponsibilities/diypets) - Cross-platform desktop mascot engine and pixel/SVG creator studio built with egui and winit
+- [Rivet, a set of open-source Linux desktop apps written in Rust with egui](https://github.com/rivetsoft/apps)
+- [Swoop](https://github.com/i-mufeng/muffin-swoop) - Download manager for Windows and macOS with per-segment progress and live speed charts drawn in egui
+- [Redline](https://github.com/ThomasConway01/redline) - Native desktop dashboard that shows live Claude, Codex and Antigravity usage limits as gauges with reset countdowns, threshold notifications and local usage history, written in Rust with egui
 - [JoeBro Desktop, a local-first workspace for Claude Code, Codex and local models on Windows and Linux](https://github.com/joexk1/JoeBro-Desktop)
+- [ZeroLog Music](https://github.com/ZerologCH/native-music-player) - Cross-platform desktop and Android music player built with egui/eframe and wgpu for local audio playback (FLAC, MP3, AAC, OGG, WAV), 10-band EQ, and live radio
