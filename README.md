@@ -60,3 +60,4 @@ These libraries are in no particular order.
 - [Redline](https://github.com/ThomasConway01/redline) - Native desktop dashboard that shows live Claude, Codex and Antigravity usage limits as gauges with reset countdowns, threshold notifications and local usage history, written in Rust with egui
 - [JoeBro Desktop, a local-first workspace for Claude Code, Codex and local models on Windows and Linux](https://github.com/joexk1/JoeBro-Desktop)
 - [ZeroLog Music](https://github.com/ZerologCH/native-music-player) - Cross-platform desktop and Android music player built with egui/eframe and wgpu for local audio playback (FLAC, MP3, AAC, OGG, WAV), 10-band EQ, and live radio
+- [Calx](https://github.com/Flick404/calx) - Spreadsheet with its own calculation engine and .xlsx support; the desktop and web app are built with egui/eframe (code written by an AI coding agent)
