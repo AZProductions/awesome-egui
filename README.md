@@ -63,3 +63,4 @@ These libraries are in no particular order.
 - [Vaulty](https://github.com/Zer-0ne/vaulty) - Local-first Bitwarden/Vaultwarden-compatible password vault with an egui desktop GUI, CLI and browser autofill
 - [ApiForge](https://github.com/Zer-0ne/apiforge) - Native, local-first desktop API client for REST, GraphQL, gRPC, WebSocket, Socket.IO, MQTT, SSE and SOAP built with Rust and egui
 - [SAM Scheduler](https://github.com/SamandSain/sam-scheduler) - Project scheduling app for Windows and macOS with a Gantt chart, critical path, resources, costs and XER files, written in Rust with egui
+- [Calx](https://github.com/Flick404/calx) - Spreadsheet with its own calculation engine and .xlsx support; the desktop and web app are built with egui/eframe (code written by an AI coding agent)
