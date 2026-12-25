@@ -60,4 +60,6 @@ These libraries are in no particular order.
 - [Redline](https://github.com/ThomasConway01/redline) - Native desktop dashboard that shows live Claude, Codex and Antigravity usage limits as gauges with reset countdowns, threshold notifications and local usage history, written in Rust with egui
 - [JoeBro Desktop, a local-first workspace for Claude Code, Codex and local models on Windows and Linux](https://github.com/joexk1/JoeBro-Desktop)
 - [ZeroLog Music](https://github.com/ZerologCH/native-music-player) - Cross-platform desktop and Android music player built with egui/eframe and wgpu for local audio playback (FLAC, MP3, AAC, OGG, WAV), 10-band EQ, and live radio
+- [Vaulty](https://github.com/Zer-0ne/vaulty) - Local-first Bitwarden/Vaultwarden-compatible password vault with an egui desktop GUI, CLI and browser autofill
+- [ApiForge](https://github.com/Zer-0ne/apiforge) - Native, local-first desktop API client for REST, GraphQL, gRPC, WebSocket, Socket.IO, MQTT, SSE and SOAP built with Rust and egui
 - [SAM Scheduler](https://github.com/SamandSain/sam-scheduler) - Project scheduling app for Windows and macOS with a Gantt chart, critical path, resources, costs and XER files, written in Rust with egui
