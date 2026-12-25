@@ -61,3 +61,5 @@ These libraries are in no particular order.
 - [JoeBro Desktop, a local-first workspace for Claude Code, Codex and local models on Windows and Linux](https://github.com/joexk1/JoeBro-Desktop)
 - [ZeroLog Music](https://github.com/ZerologCH/native-music-player) - Cross-platform desktop and Android music player built with egui/eframe and wgpu for local audio playback (FLAC, MP3, AAC, OGG, WAV), 10-band EQ, and live radio
 - [Vaulty](https://github.com/Zer-0ne/vaulty) - Local-first Bitwarden/Vaultwarden-compatible password vault with an egui desktop GUI, CLI and browser autofill
+- [ApiForge](https://github.com/Zer-0ne/apiforge) - Native, local-first desktop API client for REST, GraphQL, gRPC, WebSocket, Socket.IO, MQTT, SSE and SOAP built with Rust and egui
+
