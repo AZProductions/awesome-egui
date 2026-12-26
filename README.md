@@ -64,3 +64,4 @@ These libraries are in no particular order.
 - [ApiForge](https://github.com/Zer-0ne/apiforge) - Native, local-first desktop API client for REST, GraphQL, gRPC, WebSocket, Socket.IO, MQTT, SSE and SOAP built with Rust and egui
 - [SAM Scheduler](https://github.com/SamandSain/sam-scheduler) - Project scheduling app for Windows and macOS with a Gantt chart, critical path, resources, costs and XER files, written in Rust with egui
 - [Calx](https://github.com/Flick404/calx) - Spreadsheet with its own calculation engine and .xlsx support; the desktop and web app are built with egui/eframe (code written by an AI coding agent)
+- [AetherVault](https://github.com/iK4w4/AetherVault) - Offline password manager for Windows with Argon2id and XChaCha20-Poly1305 encryption and TOTP, built with egui/eframe
