@@ -65,3 +65,4 @@ These libraries are in no particular order.
 - [SAM Scheduler](https://github.com/SamandSain/sam-scheduler) - Project scheduling app for Windows and macOS with a Gantt chart, critical path, resources, costs and XER files, written in Rust with egui
 - [Calx](https://github.com/Flick404/calx) - Spreadsheet with its own calculation engine and .xlsx support; the desktop and web app are built with egui/eframe (code written by an AI coding agent)
 - [AetherVault](https://github.com/iK4w4/AetherVault) - Offline password manager for Windows with Argon2id and XChaCha20-Poly1305 encryption and TOTP, built with egui/eframe
+- [Vezeria](https://github.com/vezeria/vezeria) - Free SVG vector editor for illustration, type and print, with non-destructive effects, for Windows, Linux and macOS (macOS build not tested yet), built with egui/eframe (code written with a lot of AI help)
