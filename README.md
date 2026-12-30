@@ -67,3 +67,4 @@ These libraries are in no particular order.
 - [AetherVault](https://github.com/iK4w4/AetherVault) - Offline password manager for Windows with Argon2id and XChaCha20-Poly1305 encryption and TOTP, built with egui/eframe
 - [Lapsewerk](https://github.com/t-kramarczyk/lapsewerk) - Time-lapse app for macOS that develops RAW photo series into videos with deflicker, exposure ramps and keyframes, built with egui/eframe (code written with an AI coding agent)
 - [Stickmorph](https://github.com/Lemonchellaa/stickmorph) - Windows app that presents PlayStation controllers to games as an Xbox 360 pad, with rumble, lightbar and touchpad-as-mouse; the interface is built with egui (written with AI assistance)
+- [Vezeria](https://github.com/vezeria/vezeria) - Free SVG vector editor for illustration, type and print, with non-destructive effects, for Windows, Linux and macOS (macOS build not tested yet), built with egui/eframe (code written with a lot of AI help)
